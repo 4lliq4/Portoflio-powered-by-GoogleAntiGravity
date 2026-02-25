@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alliqa Ananta Amsyir — 8-Bit Portfolio</title>
+    <meta name="description" content="Portfolio website of Alliqa Ananta Amsyir — Aspiring Data Scientist, Computer Science student at IPB University. Built with an 8-bit retro game theme.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav id="game-nav">
+        <div class="nav-inner">
+            <span class="nav-logo">★ ALLIQA</span>
+            <div class="nav-links">
+                <a href="#about">ABOUT</a>
+                <a href="#skills">SKILLS</a>
+                <a href="#experience">EXP</a>
+                <a href="#achievements">TROPHY</a>
+                <a href="#education">EDU</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- ========== FLOATING GAME ELEMENTS ========== -->
+    <div class="cloud cloud-1" aria-hidden="true"></div>
+    <div class="cloud cloud-2" aria-hidden="true"></div>
+    <div class="cloud cloud-3" aria-hidden="true"></div>
+
+    <!-- ========== TITLE SCREEN / HERO ========== -->
+    <section id="hero" class="section-hero">
+        <div class="hero-content">
+            <div class="coin-counter" aria-hidden="true">
+                <span class="coin-icon">🪙</span>
+                <span class="coin-text">x <span id="coinCount">00</span></span>
+            </div>
+            <div class="hero-title-box">
+                <h1 class="hero-title glitch-text">ALLIQA ANANTA AMSYIR</h1>
+                <p class="hero-subtitle">~ ASPIRING DATA SCIENTIST ~</p>
+                <p class="hero-location">📍 IPB University, Bogor</p>
+            </div>
+            <div class="press-start">
+                <a href="#about" class="start-btn">▼ PRESS START ▼</a>
+            </div>
+        </div>
+        <!-- Ground blocks -->
+        <div class="ground" aria-hidden="true">
+            <div class="ground-row"></div>
+        </div>
+        <!-- Animated pipes -->
+        <div class="pipe pipe-left" aria-hidden="true"></div>
+        <div class="pipe pipe-right" aria-hidden="true"></div>
+    </section>
+
+    <!-- ========== ABOUT ME ========== -->
+    <section id="about" class="section-about game-section">
+        <div class="section-header">
+            <div class="question-block bounce" aria-hidden="true">?</div>
+            <h2 class="section-title">WORLD 1 — ABOUT ME</h2>
+            <div class="question-block bounce" aria-hidden="true">?</div>
+        </div>
+        <div class="about-container">
+            <div class="about-photo-wrapper">
+                <div class="pixel-frame">
+                    <img src="photo.jpg" alt="Foto Alliqa Ananta Amsyir" class="about-photo" id="aboutPhoto">
+                </div>
+                <div class="photo-nameplate">PLAYER 1</div>
+            </div>
+            <div class="about-text-box dialog-box">
+                <div class="dialog-arrow" aria-hidden="true"></div>
+                <p>I am a computer science student at IPB, graduating from high school in 2025. I am interested in programming and also in artificial intelligence (AI). Currently studying computer and AI languages such as <span class="highlight">Python</span>, <span class="highlight">JavaScript</span>, <span class="highlight">N8N</span>, <span class="highlight">OpenAI</span>, <span class="highlight">Gemini</span>, and much more.</p>
+                <p>I am skilled in administration due to my experience in high school as the OSIS secretary.</p>
+                <div class="dialog-continue">▼</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section-skills game-section">
+        <div class="section-header">
+            <div class="star-icon spin" aria-hidden="true">⭐</div>
+            <h2 class="section-title">WORLD 2 — POWER-UPS</h2>
+            <div class="star-icon spin" aria-hidden="true">⭐</div>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3 class="skill-category-title">🍄 PROFESSIONAL SKILLS</h3>
+                <div class="skill-items">
+                    <div class="skill-item power-up">
+                        <div class="power-up-icon mushroom" aria-hidden="true"></div>
+                        <span>Critical Thinking</span>
+                    </div>
+                    <div class="skill-item power-up">
+                        <div class="power-up-icon fire" aria-hidden="true"></div>
+                        <span>Language Knowledge</span>
+                    </div>
+                    <div class="skill-item power-up">
+                        <div class="power-up-icon star-power" aria-hidden="true"></div>
+                        <span>Leadership</span>
+                    </div>
+                    <div class="skill-item power-up">
+                        <div class="power-up-icon oneup" aria-hidden="true"></div>
+                        <span>Time Management</span>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3 class="skill-category-title">🔧 TECHNICAL SKILLS</h3>
+                <div class="skill-items">
+                    <div class="skill-item power-up">
+                        <div class="power-up-icon wrench" aria-hidden="true"></div>
+                        <span>Document Management</span>
+                    </div>
+                    <div class="skill-item power-up">
+                        <div class="power-up-icon bolt" aria-hidden="true"></div>
+                        <span>Problem Solving</span>
+                    </div>
+                    <div class="skill-item power-up">
+                        <div class="power-up-icon chart" aria-hidden="true"></div>
+                        <span>Data Visualization</span>
+                    </div>
+                    <div class="skill-item power-up">
+                        <div class="power-up-icon brain" aria-hidden="true"></div>
+                        <span>Understanding of AI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section id="experience" class="section-experience game-section">
+        <div class="section-header">
+            <div class="flag-icon wave" aria-hidden="true">🚩</div>
+            <h2 class="section-title">WORLD 3 — QUEST LOG</h2>
+            <div class="flag-icon wave" aria-hidden="true">🚩</div>
+        </div>
+
+        <div class="timeline">
+            <!-- Level 3-1 -->
+            <div class="timeline-item">
+                <div class="level-badge">3-1</div>
+                <div class="timeline-card dialog-box">
+                    <div class="timeline-header">
+                        <h3>Internship, Kaizen Room</h3>
+                        <span class="timeline-date">Des 2025 - Present</span>
+                    </div>
+                    <p class="timeline-company">PT. Cipta Manusia Indonesia</p>
+                    <ul class="timeline-details">
+                        <li>🪙 Create 100.000+ certificates for AI Ready ASEAN program</li>
+                        <li>🪙 Managing audience data while coordinating with officers</li>
+                        <li>🪙 Moderator of AIM ASEAN program for UMKM held by Google.org and ASEAN Foundation</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Level 3-2 -->
+            <div class="timeline-item">
+                <div class="level-badge">3-2</div>
+                <div class="timeline-card dialog-box">
+                    <div class="timeline-header">
+                        <h3>Person in Charge — Indonesian Language Course</h3>
+                        <span class="timeline-date">Jan 2026 - Present</span>
+                    </div>
+                    <p class="timeline-company">IPB University</p>
+                    <ul class="timeline-details">
+                        <li>🪙 Coordinate with relevant lecturers for class meetings</li>
+                        <li>🪙 Contact person for course related issues</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Level 3-3 -->
+            <div class="timeline-item">
+                <div class="level-badge">3-3</div>
+                <div class="timeline-card dialog-box">
+                    <div class="timeline-header">
+                        <h3>Leader — English Lover Club (ELC)</h3>
+                        <span class="timeline-date">Feb 2023 - Aug 2024</span>
+                    </div>
+                    <p class="timeline-company">High School</p>
+                    <ul class="timeline-details">
+                        <li>🪙 Leader and secretary for events held by ELC</li>
+                        <li>🪙 Communicate with teachers related to the club</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Level 3-4 -->
+            <div class="timeline-item">
+                <div class="level-badge">3-4</div>
+                <div class="timeline-card dialog-box">
+                    <div class="timeline-header">
+                        <h3>Student Council Secretary</h3>
+                        <span class="timeline-date">Jul 2023 - Aug 2024</span>
+                    </div>
+                    <p class="timeline-company">High School</p>
+                    <ul class="timeline-details">
+                        <li>🪙 Administrative management and OSIS event coordination</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ACHIEVEMENTS ========== -->
+    <section id="achievements" class="section-achievements game-section">
+        <div class="section-header">
+            <div class="trophy-icon bounce" aria-hidden="true">🏆</div>
+            <h2 class="section-title">WORLD 4 — TROPHIES</h2>
+            <div class="trophy-icon bounce" aria-hidden="true">🏆</div>
+        </div>
+
+        <div class="trophy-grid">
+            <div class="trophy-card">
+                <div class="trophy-rank gold">TOP 5</div>
+                <h3>PIMNAS-38 Branch of Scientific Papers</h3>
+                <p>Hassanuddin University</p>
+                <span class="trophy-date">November 2025</span>
+            </div>
+            <div class="trophy-card">
+                <div class="trophy-rank silver">TOP 10</div>
+                <h3>Seri x Art Singing Competition</h3>
+                <p>Ormawa Eksekutif PPKU IPB — IPB University</p>
+                <span class="trophy-date">September 2025</span>
+            </div>
+            <div class="trophy-card">
+                <div class="trophy-rank bronze">TOP 15</div>
+                <h3>Basic Stage STEM 2024 Province Level</h3>
+                <p>Kemendiktisaintek</p>
+                <span class="trophy-date">Agustus 2024</span>
+            </div>
+            <div class="trophy-card">
+                <div class="trophy-rank special">🌟</div>
+                <h3>Author's Choice Syair dan Karmina</h3>
+                <p>Perruas (Perkumpulan Rumah Seni Asnur) — International Level</p>
+                <span class="trophy-date">Des 2023 & Des 2024</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section id="education" class="section-education game-section">
+        <div class="section-header">
+            <div class="castle-icon" aria-hidden="true">🏰</div>
+            <h2 class="section-title">WORLD 5 — CASTLES</h2>
+            <div class="castle-icon" aria-hidden="true">🏰</div>
+        </div>
+
+        <div class="education-cards">
+            <div class="edu-card dialog-box">
+                <div class="edu-castle" aria-hidden="true">
+                    <div class="castle-pixel"></div>
+                </div>
+                <div class="edu-info">
+                    <h3>S1, Computer Science</h3>
+                    <p class="edu-place">IPB University</p>
+                    <span class="edu-date">April 2025 - Present</span>
+                    <div class="edu-status">🎮 IN PROGRESS...</div>
+                </div>
+            </div>
+            <div class="edu-card dialog-box">
+                <div class="edu-castle" aria-hidden="true">
+                    <div class="castle-pixel completed"></div>
+                </div>
+                <div class="edu-info">
+                    <h3>Science, Science Major</h3>
+                    <p class="edu-place">SMA Negeri 1 Selayar</p>
+                    <span class="edu-date">Juli 2022 - Juni 2025</span>
+                    <div class="edu-status completed-text">✅ COURSE CLEAR!</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional info sub-section -->
+        <div class="additional-info">
+            <h3 class="additional-title">📋 INVENTORY</h3>
+            <div class="info-grid">
+                <div class="info-item dialog-box">
+                    <h4>🌐 Languages</h4>
+                    <p>English (Intermediate), Japanese (Beginner)</p>
+                </div>
+                <div class="info-item dialog-box">
+                    <h4>📜 Certifications</h4>
+                    <p>1-Week Intro to Software Engineering — RevoU</p>
+                    <p>Introduction Financial Literacy — dicoding</p>
+                    <p>Belajar Dasar AI — dicoding</p>
+                </div>
+                <div class="info-item dialog-box">
+                    <h4>🤝 Community</h4>
+                    <p>Al-Hurriyah (PRA-IPK IPB) Volunteer</p>
+                    <p>Mobile Apps Development Community Member</p>
+                    <p>Google Developer Group — AI Branch</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section-contact game-section">
+        <div class="section-header">
+            <div class="envelope-icon bounce" aria-hidden="true">✉️</div>
+            <h2 class="section-title">WORLD 6 — CONTACT</h2>
+            <div class="envelope-icon bounce" aria-hidden="true">✉️</div>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-box dialog-box">
+                <p class="contact-intro">Want to connect? Send a message!</p>
+                <div class="contact-links">
+                    <a href="https://wa.me/6285751865828" target="_blank" rel="noopener" class="contact-link whatsapp-link" id="whatsappLink">
+                        <span class="contact-icon">📱</span>
+                        <span>WhatsApp: 085751865828</span>
+                    </a>
+                    <a href="mailto:alliqaamsyir@apps.ipb.ac.id" class="contact-link email-link">
+                        <span class="contact-icon">📧</span>
+                        <span>alliqaamsyir@apps.ipb.ac.id</span>
+                    </a>
+                    <a href="tel:+6285751865828" class="contact-link phone-link">
+                        <span class="contact-icon">📞</span>
+                        <span>+62 857-5186-5828</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer id="footer" class="game-footer">
+        <div class="footer-ground" aria-hidden="true"></div>
+        <div class="footer-content">
+            <div class="footer-flag" aria-hidden="true">🏁</div>
+            <p class="footer-message">
+                Website ini dibuat oleh <strong>Google Antigravity</strong> sebagai demonstrasi bagaimana kecerdasan buatan (AI) dapat dimanfaatkan secara konstruktif dalam pembuatan website profesional. Penggunaan teknologi AI hendaknya dilakukan secara bertanggung jawab, bijaksana, dan tidak disalahgunakan untuk tujuan yang merugikan pihak manapun. Teknologi adalah alat — manusia tetap menjadi pengambil keputusan utama.
+            </p>
+            <p class="footer-copyright">© 2025 Alliqa Ananta Amsyir — All Rights Reserved</p>
+            <p class="footer-powered">POWERED BY GOOGLE ANTIGRAVITY 🚀</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
